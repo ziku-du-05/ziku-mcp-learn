@@ -1,10 +1,3 @@
-# 📄 Ready-to-use `README.md`
-
-নিচের content সরাসরি আপনার project-এর root directory-তে **`README.md`** নামে save করতে পারেন। এটি GitHub README এবং Medium blog—দুই জায়গায় section-by-section ব্যবহার করার মতো করে লেখা হয়েছে।
-
-> Replace the placeholders such as `YOUR_USERNAME`, screenshot paths, repository URL, and author information before publishing.
-
-```md
 # 📅 Google Calendar AI Assistant with React, Ollama and MCP
 
 A full-stack AI-powered Google Calendar application built with:
@@ -1648,15 +1641,4 @@ React
 Artificial Intelligence
 Google Calendar
 ```
-
-## ✅ Before publishing
-
-- Replace every `YOUR_USERNAME`
-- Add actual screenshots
-- Remove secrets and `token.json`
-- Verify installation commands from a fresh clone
-- Add a `LICENSE` file
-- Add repository and Medium profile links
-- Mention clearly that it is a **single-user local demo**
-
 The MCP package names and stdio usage in this README align with the current official TypeScript SDK documentation; the SDK separates server and client into `@modelcontextprotocol/server` and `@modelcontextprotocol/client`. ([github.com](https://github.com/modelcontextprotocol/typescript-sdk/blob/main/packages/server/README.md?utm_source=openai)) Google’s official Calendar documentation confirms the read-only Calendar scope and the `events.list` approach used by the project. ([developers.google.com](https://developers.google.com/workspace/calendar/api/quickstart/nodejs?utm_source=openai)) Vite’s current documentation lists Node.js `20.19+` or `22.12+` for current releases. ([vite.dev](https://vite.dev/guide/?utm_source=openai))
